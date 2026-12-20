@@ -1,4 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": { "layer0": "rustarmor:item/rust_metal_facemask" }
-}
